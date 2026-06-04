@@ -1,0 +1,6 @@
+playwright
+pytest
+pyxelator
+python-dotenv
+allure
+pyclean

@@ -1,0 +1,27 @@
+how to hit 
+C:\Users\vendor.azmi\OneDrive - PT. ALTO Network\Documents\PERSONAL\AUTOMATION\KO5_PWS\playwright_pytest_pom\tests> pytest
+if without pytest.ini
+C:\Users\vendor.azmi\OneDrive - PT. ALTO Network\Documents\PERSONAL\AUTOMATION\KO5_PWS\playwright_pytest_pom\tests>pytest test_login.py
+atau hit pytest tests/test_product.py
+
+
+Folder and File
+├─ pages
+│    ├─ login.py
+│    └─ product.py
+│
+├─ tests
+│    ├─ conftest.py
+│    ├─ test_login.py
+│    └─ test_product.py
+│
+├─ locators
+│    ├─ login.py
+│    └─ product.py
+├─ data
+├─ common
+├─ .env 
+├─ pytest.ini
+├─ requirements.txt
+│
+└─ selesai
